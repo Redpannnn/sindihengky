@@ -26,10 +26,12 @@ export const ASSET = {
     "/music/janjisuci.mp3",
 };
 
-export const GALLERY_PHOTOS = Array.from(
-  { length: 6 },
-  (_, i) => `${CDN}/FOTO-${i + 1}.jpg`
-);
+export const GALLERY_PHOTOS = [
+  "https://ik.imagekit.io/au8q7zdvt/VINTAGE%20PEACOCK/HENGKY&SINDI/HENGSIN%204.jpg?updatedAt=1795660939292",
+  "https://ik.imagekit.io/au8q7zdvt/VINTAGE%20PEACOCK/HENGKY&SINDI/HENGSIN%203.jpg?updatedAt=1795660939174",
+  "https://ik.imagekit.io/au8q7zdvt/VINTAGE%20PEACOCK/HENGKY&SINDI/HENGSIN%205.jpg?updatedAt=1795660939128",
+  "https://ik.imagekit.io/au8q7zdvt/VINTAGE%20PEACOCK/HENGKY&SINDI/HENGSIN%202.jpg?updatedAt=1795660939062",
+];
 
 export const WEDDING = {
   couple: "Sindi & Hengky",
