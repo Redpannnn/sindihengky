@@ -27,7 +27,7 @@ export default function CoverSlide({ guestName, onOpen }: CoverSlideProps) {
   // Tombol: di video, nama mempelai "Nabila & Ainil" selesai ~47% tinggi,
   // teks "Kepada Yth." mulai ~69.5%. Tombol ditaruh di 51% —
   // tepat di bawah nama mempelai, di atas "Kepada Yth.".
-  const buttonTop = 0.51 * rect.dispH - rect.offY;
+  const buttonTop = 1.51 * rect.dispH - rect.offY;
 
   return (
     <div
@@ -64,7 +64,7 @@ export default function CoverSlide({ guestName, onOpen }: CoverSlideProps) {
       >
         <button
           onClick={onOpen}
-          className="animate-soft-pulse flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#2f4a38] px-4 py-1.5 text-[11px] font-medium tracking-wide text-white shadow-lg transition-transform hover:scale-105 active:scale-95 sm:text-xs"
+          className="animate-soft-pulse flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#2f4a38] px-3 py-1 text-[11px] font-medium tracking-wide text-white shadow-lg transition-transform hover:scale-105 active:scale-95 sm:text-xs"
         >
           <MailOpen className="h-3 w-3" aria-hidden />
           Buka Undangan
