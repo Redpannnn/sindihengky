@@ -9,9 +9,9 @@ export const ASSET = {
   /** Video cover (slide 1) */
   cover: `${CDN}/SLIDE1.mp4`,
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
-  opening: `${CDN}/SLIDE2.mp4`,
+  opening: `${CDN}/SLIDE3.mp4`,
   /** Video mempelai (slide 3) — video panjang 1080x3350, discroll */
-  couple: `${CDN}/SLIDE3.mp4`,
+  couple: `${CDN}/SLIDE2.mp4`,
   /** Video save the date (slide 4) — sudah ada kotak Hari/Jam/Menit/Detik */
   saveTheDate: `${CDN}/SLIDE4.mp4`,
   /** Background RSVP (slide 8) */
