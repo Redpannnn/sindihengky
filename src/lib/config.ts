@@ -44,8 +44,7 @@ export const WEDDING = {
   dateLabel: "Minggu, 20 Desember 2026",
   timeLabel: "Pukul 09.00 WIB - Selesai",
   venue: "Rumah Mempelai Wanita",
-  address: "Dusun 04, RT 019/RW 007, Desa sumberrejo, 
-Kec. Kotagajah,  Kab. Lampung Tengah ",
+  address: "Dusun 04, RT 019/RW 007, Desa sumberrejo",
 };
 
 export const GIFTS = [
