@@ -181,20 +181,30 @@ function parseGuestLines(text: string): { name: string; code?: string }[] {
  * Edit teks template langsung di sini bila perlu.
  */
 function buildInviteMessage(name: string, url: string) {
-  const couple = `${WEDDING.brideFull} & ${WEDDING.groomFull}`;
+  const couple = WEDDING.couple;
   return [
-    "Assalamualikum Wr. Wb",
+    "Kepada Yth.",
+    "Bapak/Ibu/Saudara/i",
+    `*${name} & Partner*`,
+    "_____",
     "",
-    `Dengan memohon Rahmat Dan Ridho Allah SWT, Dan tanpa mengurangi rasa hormat kami. melalui media sosial ini, kami *${couple}* mengundang Bapak/Ibu/Sdr/i ${name} untuk berkenan hadir di acara pernikahan kami.`,
+    "*Assalamualaikum Warahmatullahi Wabarakatuh*",
     "",
-    "Detail Acara:",
-    `Link undangan: ${url}`,
+    "Tanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i, teman sekaligus sahabat, untuk menghadiri acara pernikahan kami.",
     "",
-    "Merupakan suatu kehormatan dan kebahagiaan jika Anda bersedia hadir dan turut memberikan doa restu untuk kami",
+    "*Berikut link undangan kami*, untuk info lengkap dari acara, bisa kunjungi :",
     "",
-    `Terimakasih kami sampaikan Bapak/Ibu/Sdr/i ${name}.`,
+    url,
     "",
-    "Wassalamualaikum Wr.Wb",
+    "Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan untuk hadir dan memberikan doa restu.",
+    "",
+    "*Wassalamualaikum Warahmatullahi Wabarakatuh*",
+    "",
+    "Terima Kasih",
+    "",
+    "Hormat kami,",
+    couple,
+    "____",
   ].join("\n");
 }
 
