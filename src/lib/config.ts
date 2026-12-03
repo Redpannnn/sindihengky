@@ -14,10 +14,8 @@ export const ASSET = {
   couple: `${CDN}/SLIDE3.mp4`,
   /** Video save the date (slide 4) — sudah ada kotak Hari/Jam/Menit/Detik */
   saveTheDate: `${CDN}/SLIDE4.mp4`,
-  /** Our love story (slide 5) */
-  loveStory: `${CDN}/SLIDE-4.jpg`,
   /** Background RSVP (slide 8) */
-  rsvpBg: `${CDN}/BG.mp4`,
+  rsvpBg: `${CDN}/BGJ.jpg`,
   /** Video penutup (slide 9) */
   closing: `${CDN}/SLIDE8.mp4`,
   /** Wallpaper galeri & gift */
@@ -25,7 +23,7 @@ export const ASSET = {
     "https://undanganlink.id/assets/our-wedding/preset-3/images/bg-mempelai.png",
   /** Lagu latar (auto play saat slide 2 dibuka) */
   music:
-    "/music/tiaraanidini.mp3",
+    "/music/janjisuci.mp3",
 };
 
 export const GALLERY_PHOTOS = Array.from(
@@ -34,24 +32,24 @@ export const GALLERY_PHOTOS = Array.from(
 );
 
 export const WEDDING = {
-  couple: "Nabila & Ainil",
-  brideShort: "Nabila",
-  groomShort: "Ainil",
-  brideFull: "Maghfirotun Nabila",
-  groomFull: "Ainil Mulki Zubaidillah",
-  brideParents: "Bapak Sugianto & Ibu Rusmiati",
-  groomParents: "Bapak Drs. Subli & Ibu Mariyam S.pdl",
+  couple: "Sindi & Hengky",
+  brideShort: "Sindi",
+  groomShort: "Hengky",
+  brideFull: "Sindi Septi Zahra",
+  groomFull: "Hengky Kurniawan",
+  brideParents: "Bapak Tarno  & Ibu Satilah",
+  groomParents: "Bapak Mumtaman  & Ibu Iis Winarti",
   /** Target countdown — akad nikah */
-  dateISO: "2027-01-24T08:00:00+07:00",
-  dateLabel: "Minggu, 24 Januari 2027",
-  timeLabel: "Pukul 08.00 WIB - Selesai",
+  dateISO: "2026-12-20T09:00:00+07:00",
+  dateLabel: "Minggu, 20 Desember 2026",
+  timeLabel: "Pukul 09.00 WIB - Selesai",
   venue: "Rumah Mempelai Wanita",
-  address: "Watukebo, Wongsorejo, Banyuwangi",
+  address: "Dusun 04, RT 019/RW 007, Desa sumberrejo, 
+Kec. Kotagajah,  Kab. Lampung Tengah ",
 };
 
 export const GIFTS = [
-  { bank: "DANA", account: "081934219824", holder: "Maghfirotun Nabila" },
-  { bank: "Seabank", account: "901986775849", holder: "Maghfirotun Nabila" },
+  { bank: "MANDIRI", account: "1630011226407", holder: "Sindi Septi Zahra" },
 ];
 
 /**
