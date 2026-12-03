@@ -17,7 +17,7 @@ export const ASSET = {
   /** Our love story (slide 5) */
   loveStory: `${CDN}/SLIDE-4.jpg`,
   /** Background RSVP (slide 8) */
-  rsvpBg: `${CDN}/BGP.mp4`,
+  rsvpBg: `${CDN}/BG.mp4`,
   /** Video penutup (slide 9) */
   closing: `${CDN}/SLIDE8.mp4`,
   /** Wallpaper galeri & gift */
