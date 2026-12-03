@@ -6,7 +6,6 @@ import { ASSET } from "@/lib/config";
 import CoverSlide from "./CoverSlide";
 import VideoSlide from "./VideoSlide";
 import SaveTheDateSlide from "./SaveTheDateSlide";
-import LoveStorySlide from "./LoveStorySlide";
 import GallerySlide from "./GallerySlide";
 import GiftSlide from "./GiftSlide";
 import RsvpSlide from "./RsvpSlide";
@@ -107,7 +106,7 @@ export default function Invitation() {
       {opened && (
         <main className="relative mx-auto w-full max-w-[480px] shadow-[0_0_80px_rgba(0,0,0,0.55)]">
           {/* Slide 2 — pembuka, QS. Ar-Rum: 21 */}
-          <VideoSlide src={ASSET.opening} />
+          <VideoSlide src={ASSET.opening} fill={false} />
 
           {/* Slide 3 — video panjang kartu mempelai (discroll ke bawah) */}
           <VideoSlide src={ASSET.couple} fill={false} />
@@ -128,7 +127,7 @@ export default function Invitation() {
           <RsvpSlide guestName={guestName} />
 
           {/* Slide 9 — penutup */}
-          <VideoSlide src={ASSET.closing} />
+          <VideoSlide src={ASSET.closing} fill={false} />
         </main>
       )}
 
