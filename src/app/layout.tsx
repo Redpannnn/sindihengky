@@ -26,15 +26,15 @@ const greatVibes = Great_Vibes({
 });
 
 export const metadata: Metadata = {
-  title: "The Wedding of Nabila & Ainil",
+  title: "The Wedding of Sindi & Hengky",
   description:
-    "Undangan pernikahan Nabila & Ainil — Minggu, 24 Januari 2027, Watukebo, Wongsorejo, Banyuwangi.",
-  keywords: ["undangan", "pernikahan", "Nabila", "Ainil", "wedding invitation"],
-  authors: [{ name: "Nabila & Ainil" }],
+    "Undangan pernikahan Sindi & Hengky — Minggu, 20 Desember 2026, Dusun 04, RT 019/RW 007, Desa sumberrejo",
+  keywords: ["undangan", "pernikahan", "Sindi", "Hengky", "wedding invitation"],
+  authors: [{ name: "Sindi & Hengky" }],
   openGraph: {
-    title: "The Wedding of Nabila & Ainil",
+    title: "The Wedding of Sindi & Hengky",
     description:
-      "Undangan pernikahan Nabila & Ainil — Minggu, 24 Januari 2027, Watukebo, Wongsorejo, Banyuwangi.",
+      "Undangan pernikahan Sindi & Hengky — Minggu, 20 Desember 2026, Dusun 04, RT 019/RW 007, Desa sumberrejo",
     type: "website",
   },
 };
