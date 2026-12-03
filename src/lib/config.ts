@@ -3,23 +3,23 @@
  * The Wedding of Nabila & Ainil
  */
 
-const CDN = "https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/NABILA-AINIL";
+const CDN = "https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/SindiHengkyMedia";
 
 export const ASSET = {
   /** Video cover (slide 1) */
-  cover: `${CDN}/SLIDE-1.mp4`,
+  cover: `${CDN}/SLIDE1.mp4`,
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
-  opening: `${CDN}/SLIDE-2.mp4`,
+  opening: `${CDN}/SLIDE2.mp4`,
   /** Video mempelai (slide 3) — video panjang 1080x3350, discroll */
-  couple: `${CDN}/SLIDE3BARU.mp4`,
+  couple: `${CDN}/SLIDE3.mp4`,
   /** Video save the date (slide 4) — sudah ada kotak Hari/Jam/Menit/Detik */
   saveTheDate: `${CDN}/SLIDE4.mp4`,
   /** Our love story (slide 5) */
   loveStory: `${CDN}/SLIDE-4.jpg`,
   /** Background RSVP (slide 8) */
-  rsvpBg: `${CDN}/SLIDE-8.jpg`,
+  rsvpBg: `${CDN}/BGP.mp4`,
   /** Video penutup (slide 9) */
-  closing: `${CDN}/SLIDE-9.mp4`,
+  closing: `${CDN}/SLIDE8.mp4`,
   /** Wallpaper galeri & gift */
   wallpaper:
     "https://undanganlink.id/assets/our-wedding/preset-3/images/bg-mempelai.png",
