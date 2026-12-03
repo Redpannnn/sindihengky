@@ -17,11 +17,10 @@ import MusicToggle from "./MusicToggle";
  *  2. SLIDE-2.mp4 — musik auto-play mulai di sini
  *  3. SLIDE-3.mp4 — video panjang (mempelai), discroll natural
  *  4. SLIDE-5.mp4 — save the date + countdown
- *  5. SLIDE-4.jpg — our love story
- *  6. Galeri
- *  7. Amplop digital
- *  8. RSVP
- *  9. SLIDE-9.mp4 — penutup
+ *  5. Galeri
+ *  6. Amplop digital
+ *  7. RSVP
+ *  8. SLIDE-9.mp4 — penutup
  */
 export default function Invitation() {
   const searchParams = useSearchParams();
@@ -114,10 +113,7 @@ export default function Invitation() {
           {/* Slide 4 — save the date + countdown */}
           <SaveTheDateSlide />
 
-          {/* Slide 5 — our love story */}
-          <LoveStorySlide />
-
-          {/* Slide 6 — galeri */}
+          {/* Slide 5 — galeri */}
           <GallerySlide />
 
           {/* Slide 7 — amplop digital */}
