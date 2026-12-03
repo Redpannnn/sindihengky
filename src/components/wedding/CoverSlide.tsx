@@ -24,10 +24,6 @@ export default function CoverSlide({ guestName, onOpen }: CoverSlideProps) {
   // Nama tamu: 74.9% tinggi video — tepat di bawah teks "Saudara/i" (74.4%)
   const nameTop = 0.749 * rect.dispH - rect.offY;
 
-  // Tombol: di video, nama mempelai "Nabila & Ainil" selesai ~47% tinggi,
-  // teks "Kepada Yth." mulai ~69.5%. Tombol ditaruh di 51% —
-  // tepat di bawah nama mempelai, di atas "Kepada Yth.".
-  const buttonTop = 0.51 * rect.dispH - rect.offY;
   // Tombol: di video, nama mempelai "Sindi & Hengky" selesai ~50% tinggi,
   // teks "Kepada Yth." mulai ~69.5%. Tombol ditaruh di 56% —
   // di bawah nama mempelai, di atas "Kepada Yth.".
